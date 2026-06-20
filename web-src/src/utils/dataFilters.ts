@@ -195,6 +195,7 @@ export const VENUE_DATA_FILTER: DataFilter = {
   localizations: { type: 'object', localizable: false, submittable: true },
   localizationOverrides: { type: 'object', localizable: false, submittable: true },
   additionalInformation: { type: 'string', localizable: true, submittable: true },
+  additionalDirections: { type: 'string', localizable: true, submittable: true },
   creationTime: { type: 'string', localizable: false, submittable: false },
   modificationTime: { type: 'string', localizable: false, submittable: true },
 }

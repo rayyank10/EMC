@@ -145,8 +145,11 @@ export const VenueComponent: React.FC = () => {
         const additionalInfoSame =
           (venueData.additionalInformation || '') ===
           (existingLocalized.additionalInformation ?? existingVenue.additionalInformation ?? '')
+        const additionalDirectionsSame =
+          (venueData.additionalDirections || '') ===
+          (existingLocalized.additionalDirections ?? existingVenue.additionalDirections ?? '')
         
-        if (placeIdSame && venueNameSame && additionalInfoSame) {
+        if (placeIdSame && venueNameSame && additionalInfoSame && additionalDirectionsSame) {
           // Nothing relevant changed — skip the API call entirely
           return
         }
@@ -162,6 +165,7 @@ export const VenueComponent: React.FC = () => {
         formattedAddress: venueData.formattedAddress,
         addressComponents: venueData.addressComponents,
         additionalInformation: venueData.additionalInformation,
+        additionalDirections: venueData.additionalDirections,
       }, locale)
       
       // For updates, fill in any required fields that our form data might be
