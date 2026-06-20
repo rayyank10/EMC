@@ -550,6 +550,7 @@ export interface VenueData {
   gmtOffset?: number
   addressComponents?: AddressComponent[] // Required by OpenAPI for venue creation
   additionalInformation?: string // "Instructions for attendees" in UI
+  additionalDirections?: string // Inline directions shown beneath the address
   /** Venue step only — ESP imageKind `venue-additional-image` / `venue-map-image`; not `venue-image` (Additional Content). */
   venueAdditionalImageUrl?: string
   venueAdditionalImageId?: string
